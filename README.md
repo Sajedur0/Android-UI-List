@@ -1,6 +1,24 @@
-# Android, Web & Mobile UI Design Styles
+<div align="center">
+  <img src="images/ui-style-catalogue-logo.svg" alt="UI Style Catalogue logo" width="96" height="96">
+  <h1>Android, Web &amp; Mobile UI Design Styles</h1>
+  <p>A visual catalogue of UI styles, design systems, layouts, interactions, and UX patterns.</p>
+  <p>
+    <img src="https://img.shields.io/badge/UI%20styles-185-7c3aed?style=for-the-badge" alt="185 UI styles">
+    <img src="https://img.shields.io/badge/Categories-15-0891b2?style=for-the-badge" alt="15 categories">
+    <img src="https://img.shields.io/badge/Thumbnails-SVG-f97316?style=for-the-badge" alt="SVG thumbnails">
+    <img src="https://img.shields.io/badge/Android-Web-Mobile-16a34a?style=for-the-badge" alt="Android, web, and mobile">
+  </p>
+</div>
 
-> A visual reference catalogue of 185 UI design styles, systems, layout patterns, interaction patterns and UX approaches. Each entry includes an original, lightweight SVG concept thumbnail. These thumbnails are illustrative interpretations, not official design-system screenshots.
+Each entry includes an original, lightweight SVG concept thumbnail. These thumbnails are illustrative interpretations, not official design-system screenshots.
+
+## License
+
+Copyright © 2026 Sajedur0. All rights reserved.
+
+No license is granted to reuse this repository or its contents outside the rights GitHub grants under its Terms of Service, including the right to view and fork a public repository through GitHub. Any other copying, modification, redistribution, republishing, or use requires prior written permission from the copyright holder. Do not present this work as your own. Third-party names and trademarks remain the property of their respective owners.
+
+See [LICENSE](LICENSE) for the full terms.
 
 ## Contents
 
