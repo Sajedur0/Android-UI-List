@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="190" viewBox="0 0 300 190">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101827"/><stop offset="1" stop-color="#273b61"/></linearGradient></defs>
+<rect width="300" height="190" rx="18" fill="url(#g)"/>
+<text x="35" y="85" font-family="Arial,sans-serif" font-size="48" font-weight="700" fill="#f4f8ff">Aa</text><rect x="38" y="103" width="170" height="5" rx="2" fill="#32d7ff"/><rect x="38" y="117" width="118" height="4" rx="2" fill="#f4f8ff" opacity=".35"/><rect x="38" y="130" width="145" height="4" rx="2" fill="#f4f8ff" opacity=".2"/>
+<text x="150" y="178" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#f4f8ff" opacity=".75">Editorial Design</text>
+</svg>

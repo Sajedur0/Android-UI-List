@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="190" viewBox="0 0 300 190">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset="1" stop-color="#d9d9d9"/></linearGradient></defs>
+<rect width="300" height="190" rx="18" fill="url(#g)"/>
+<rect x="38" y="38" width="224" height="112" rx="8" fill="#101820" stroke="#555555" stroke-width="2"/><path d="M55 122 L92 92 L125 108 L166 65 L205 88 L245 55" fill="none" stroke="#555555" stroke-width="4"/><circle cx="166" cy="65" r="6" fill="#555555"/><path d="M55 55 H115 M55 65 H90" stroke="#ffffff" opacity=".7" stroke-width="3"/>
+<text x="150" y="178" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#111111" opacity=".75">Sci-Fi UI</text>
+</svg>

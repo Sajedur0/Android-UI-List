@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="190" viewBox="0 0 300 190">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101827"/><stop offset="1" stop-color="#273b61"/></linearGradient></defs>
+<rect width="300" height="190" rx="18" fill="url(#g)"/>
+<circle cx="95" cy="90" r="38" fill="#32d7ff"/><circle cx="150" cy="90" r="38" fill="#32d7ff" opacity=".55"/><circle cx="205" cy="90" r="38" fill="#32d7ff" opacity=".25"/><path d="M45 145 Q150 175 255 145" fill="none" stroke="#f4f8ff" stroke-width="4"/>
+<text x="150" y="178" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#f4f8ff" opacity=".75">Motion-Driven UI</text>
+</svg>
